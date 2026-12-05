@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hintfork"
+version = "0.1.0"
+description = "HintFork inference and benchmark scoring for visual reasoning"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.11.0",
+    "torchvision==0.26.0",
+    "transformers @ git+https://github.com/huggingface/transformers.git@c472755e79aac54d675845bff5e5c821c21260af",
+    "tokenizers==0.22.2",
+    "numpy==1.26.4",
+    "Pillow==12.2.0",
+    "safetensors==0.8.0",
+    "huggingface-hub>=0.36",
+    "httpx==0.28.1",
+    "sympy==1.14.0",
+    "mpmath==1.3.0",
+    "pylatexenc==2.10",
+    "math-verify==0.9.0",
+    "latex2sympy2-extended==1.11.0",
+    "antlr4-python3-runtime==4.13.2",
+    "tqdm",
+]
+
+[project.scripts]
+hintfork = "hintfork.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["hintfork*"]
+
+[tool.setuptools.package-data]
+hintfork = ["mmk_id_batches.json"]
+"hintfork._vendor.mathruler" = ["LICENSE"]
