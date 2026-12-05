@@ -77,6 +77,18 @@ Scores are written to `scores/result.json`. The OOD mean weights each of the fiv
 
 The default judge uses the OpenAI Responses API with `gpt-6-luna` and `reasoning.effort` set to `high`. For unresolved OOD answers, copy `.env.example` to `.env`, fill in `OPENAI_API_KEY`, then rerun the scoring command with `HINTFORK_API_ENV=./.env` and `--api`.
 
+## Citation
+
+```bibtex
+@misc{2612.hintfork,
+      title={Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation},
+      author={Tengjun Huang and Yijie Xu and Fuxiang Zhai and {Dr. Hui Xiong, Fellow of ACM, AAAS, AAAI and IEEE}},
+      year={2026},
+      publisher={alphaXiv},
+      url={https://www.alphaxiv.org/abs/2612.hintfork},
+}
+```
+
 ## Acknowledgement
 
 We thank the NoisyRollout team for releasing their evaluation code, which we used as a reference when developing HintFork's benchmark evaluation.
