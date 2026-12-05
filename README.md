@@ -81,11 +81,11 @@ The default judge uses the OpenAI Responses API with `gpt-6-luna` and `reasoning
 
 ```bibtex
 @misc{2612.hintfork,
-      title={Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation},
-      author={Tengjun Huang and Yijie Xu and Fuxiang Zhai and {Dr. Hui Xiong, Fellow of ACM, AAAS, AAAI and IEEE}},
-      year={2026},
-      publisher={alphaXiv},
-      url={https://www.alphaxiv.org/abs/2612.hintfork},
+  title     = {Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation},
+  author    = {Tengjun Huang and Yijie Xu and Fuxiang Zhai and Hui Xiong},
+  year      = {2026},
+  publisher = {alphaXiv},
+  url       = {https://www.alphaxiv.org/abs/2612.hintfork},
 }
 ```
 
