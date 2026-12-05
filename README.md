@@ -79,7 +79,7 @@ The default judge uses the OpenAI Responses API with `gpt-6-luna` and `reasoning
 
 ## Citation
 
-If you find this paper or repository useful for your work, please give it a star ⭐ and cite it as follows:
+If you find this paper or repository useful for your work, we’d appreciate it if you starred the repository ⭐ and cited the paper:
 
 ```bibtex
 @misc{2612.hintfork,
