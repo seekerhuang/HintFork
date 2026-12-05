@@ -1,7 +1,7 @@
 <h1 align="center">HintFork</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/alphaXiv-Coming_Soon-lightgrey?logo=alphaxiv" alt="alphaXiv Coming Soon">
+  <a href="https://www.alphaxiv.org/abs/2612.hintfork"><img src="https://img.shields.io/badge/alphaXiv-Paper-blue?logo=alphaxiv" alt="Paper on alphaXiv"></a>
   <img src="https://img.shields.io/badge/arXiv-Coming_Soon-lightgrey?logo=arxiv" alt="arXiv Coming Soon">
   <a href="https://huggingface.co/datasets/seekerhuang/hintfork-dataset"><img src="https://img.shields.io/badge/HF_Data-HintFork-FF9D00?logo=huggingface" alt="Hugging Face Data"></a>
   <a href="https://huggingface.co/seekerhuang/hintfork"><img src="https://img.shields.io/badge/HF_Model-HintFork-FFD21E?logo=huggingface" alt="Hugging Face Model"></a>
