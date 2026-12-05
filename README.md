@@ -79,6 +79,8 @@ The default judge uses the OpenAI Responses API with `gpt-6-luna` and `reasoning
 
 ## Citation
 
+If you find this paper or repository useful for your work, please give it a star ⭐ and cite it as follows:
+
 ```bibtex
 @misc{2612.hintfork,
   title     = {Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation},
