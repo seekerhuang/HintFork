@@ -1,8 +1,8 @@
 <h1 align="center">HintFork</h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.09090"><img src="https://img.shields.io/badge/arXiv-2612.09090-red?logo=arxiv" alt="arXiv 2612.09090"></a>
   <a href="https://www.alphaxiv.org/pdf/2612.hintfork"><img src="https://img.shields.io/badge/alphaXiv-Paper-blue?logo=alphaxiv" alt="Paper on alphaXiv"></a>
-  <img src="https://img.shields.io/badge/arXiv-Coming_Soon-lightgrey?logo=arxiv" alt="arXiv Coming Soon">
   <a href="https://huggingface.co/datasets/seekerhuang/hintfork-dataset"><img src="https://img.shields.io/badge/HF_Data-HintFork-FF9D00?logo=huggingface" alt="Hugging Face Data"></a>
   <a href="https://huggingface.co/seekerhuang/hintfork"><img src="https://img.shields.io/badge/HF_Model-HintFork-FFD21E?logo=huggingface" alt="Hugging Face Model"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-green" alt="Apache 2.0 License"></a>
@@ -82,12 +82,14 @@ The default judge uses the OpenAI Responses API with `gpt-6-luna` and `reasoning
 If you find this paper or repository useful for your work, we’d appreciate it if you starred the repository ⭐ and cited the paper:
 
 ```bibtex
-@misc{2612.hintfork,
-  title     = {Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation},
-  author    = {Tengjun Huang and Yijie Xu and Fuxiang Zhai and Hui Xiong},
-  year      = {2026},
-  publisher = {alphaXiv},
-  url       = {https://www.alphaxiv.org/abs/2612.hintfork},
+@misc{huang2026hinthypothesisteachingreasoning,
+      title={Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation}, 
+      author={Tengjun Huang and Yijie Xu and Fuxiang Zhai and Hui Xiong},
+      year={2026},
+      eprint={2612.09090},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.09090}, 
 }
 ```
 
