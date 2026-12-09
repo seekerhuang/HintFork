@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.09090"><img src="https://img.shields.io/badge/arXiv-2612.09090-red?logo=arxiv" alt="arXiv 2612.09090"></a>
-  <a href="https://www.alphaxiv.org/pdf/2612.hintfork"><img src="https://img.shields.io/badge/alphaXiv-Paper-blue?logo=alphaxiv" alt="Paper on alphaXiv"></a>
+  <a href="https://www.alphaxiv.org/abs/2612.hintforkv2"><img src="https://img.shields.io/badge/alphaXiv-Paper-blue?logo=alphaxiv" alt="Paper on alphaXiv"></a>
   <a href="https://huggingface.co/datasets/seekerhuang/hintfork-dataset"><img src="https://img.shields.io/badge/HF_Data-HintFork-FF9D00?logo=huggingface" alt="Hugging Face Data"></a>
   <a href="https://huggingface.co/seekerhuang/hintfork"><img src="https://img.shields.io/badge/HF_Model-HintFork-FFD21E?logo=huggingface" alt="Hugging Face Model"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-green" alt="Apache 2.0 License"></a>
